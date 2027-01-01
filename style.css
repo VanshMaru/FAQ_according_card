@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Kumbh Sans', sans-serif;
+  font-size: 12px;
+  background: linear-gradient(180deg, hsl(273, 75%, 66%) 0%, hsl(240, 73%, 65%) 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+}
+
+.card-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 920px;
+}
+
+.box-img {
+  position: absolute;
+  top: 205px;
+  left: -93px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 23px;
+  display: flex;
+  align-items: center;
+  min-height: 510px;
+  box-shadow: 0 30px 50px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  background-image: url('./images/bg-pattern-desktop.svg');
+  background-repeat: no-repeat;
+  background-position: -575px -295px;
+}
+
+.left {
+  width: 48%;
+  position: relative;
+}
+
+.woman-desktop {
+  display: block;
+  margin-left: -84px;
+  width: 472px;
+  max-width: none;
+}
+
+.woman-mobile {
+  display: none;
+}
+
+.right {
+  width: 52%;
+  padding: 60px 95px 60px 15px;
+}
+
+.right h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: hsl(238, 29%, 16%);
+  margin-bottom: 24px;
+}
+
+.item {
+  border-bottom: 1px solid hsl(240, 5%, 91%);
+}
+
+.q {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  color: hsl(237, 12%, 33%);
+  text-align: left;
+  cursor: pointer;
+}
+
+.q:hover {
+  color: hsl(14, 88%, 65%);
+}
+
+.arrow {
+  transition: transform 0.2s ease;
+  margin-left: 12px;
+}
+
+.a {
+  display: none;
+  font-size: 12px;
+  line-height: 1.5;
+  color: hsl(240, 6%, 50%);
+  padding-bottom: 16px;
+}
+
+.item.open .q {
+  font-weight: 700;
+  color: hsl(238, 29%, 16%);
+}
+
+.item.open .arrow {
+  transform: rotate(180deg);
+}
+
+.item.open .a {
+  display: block;
+}
+
+/* Mobile Layout */
+@media (max-width: 860px) {
+  body {
+    padding: 148px 24px 60px;
+  }
+
+  .card-wrap {
+    max-width: 327px;
+  }
+
+  .box-img,
+  .woman-desktop {
+    display: none;
+  }
+
+  .card {
+    flex-direction: column;
+    overflow: visible;
+    min-height: auto;
+    background-image: url('./images/bg-pattern-mobile.svg');
+    background-position: top center;
+    padding: 0 24px 48px;
+  }
+
+  .left {
+    width: 100%;
+    height: 110px;
+  }
+
+  .woman-mobile {
+    display: block;
+    width: 237px;
+    margin: -108px auto 0;
+  }
+
+  .right {
+    width: 100%;
+    padding: 20px 0 0;
+  }
+
+  .right h1 {
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .q {
+    font-size: 13px;
+    padding: 16px 0;
+  }
+}
